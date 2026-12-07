@@ -32,9 +32,11 @@ export function Layout() {
               className="grid h-8 w-8 place-items-center rounded-lg text-sm font-black text-white"
               style={{ background: 'var(--accent)' }}
             >
-              A
+              <svg viewBox="0 0 24 24" className="h-4 w-4" fill="currentColor" aria-hidden="true">
+                <path d="M8 5v14l11-7z" />
+              </svg>
             </span>
-            AzMy-Dev-Ops Roadmap
+            جرّبها بالعربي
           </Link>
 
           <nav className="order-3 flex w-full items-center gap-1 md:order-none md:w-auto">
